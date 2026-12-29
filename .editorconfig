@@ -1,0 +1,8 @@
+root = true
+
+[*.cs]
+# 即使單行 if / else / 迴圈也強制加上大括號 {}
+csharp_prefer_braces = true:warning
+
+# 不要因為單行長度主動換行
+max_line_length = off
